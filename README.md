@@ -36,7 +36,7 @@ Phase 1 foundation is in place:
 
 ## Before production launch
 
-1. Replace `https://techpulse-ai.example.com` with the production domain in `app/layout.tsx`, `app/sitemap.ts`, and `app/robots.ts`.
+1. Set the production domain in `app/layout.tsx`, `app/sitemap.ts`, and `app/robots.ts`.
 2. Add a real editorial/contact email.
 3. Add analytics and Search Console verification.
 4. Add consent management before enabling personalized advertising where required.
